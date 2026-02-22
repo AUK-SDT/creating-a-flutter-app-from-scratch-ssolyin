@@ -40,7 +40,6 @@ class RecipePage extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
 
-            // REQUIREMENT: Image.asset with styling
             Stack(
               alignment: Alignment.bottomRight,
               children: [
@@ -48,7 +47,7 @@ class RecipePage extends StatelessWidget {
                   height: 250,
                   width: double.infinity,
                   child: Image.asset(
-                    'assets/images/food.jpg', // Ensure this file exists!
+                    'assets/images/food.jpg',
                     fit: BoxFit.cover,
                     errorBuilder: (c, e, s) => Container(
                         color: Colors.grey[300],
@@ -56,7 +55,6 @@ class RecipePage extends StatelessWidget {
                     ),
                   ),
                 ),
-                // PRACTICE: Container styling (Price Tag)
                 Container(
                   margin: const EdgeInsets.all(12),
                   padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
@@ -75,18 +73,16 @@ class RecipePage extends StatelessWidget {
               ],
             ),
 
-            // PRACTICE: Padding for content
             Padding(
               padding: const EdgeInsets.all(20.0),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
 
-                  // REQUIREMENT: Custom Font for Title
                   const Text(
                     'The Caramelized Double Stack',
                     style: TextStyle(
-                      fontFamily: 'MenuFont', // Your custom font
+                      fontFamily: 'MenuFont',
                       fontSize: 32,
                       fontWeight: FontWeight.bold,
                       color: Colors.brown,
@@ -145,7 +141,6 @@ class RecipePage extends StatelessWidget {
                   ),
 
                   const SizedBox(height: 30),
-                  // Wrap in SizedBox to force the width and height
                   SizedBox(
                     width: double.infinity,
                     height: 50,
@@ -163,7 +158,7 @@ class RecipePage extends StatelessWidget {
                         foregroundColor: Colors.white,
                         elevation: 5,
                         shape: RoundedRectangleBorder(
-                          borderRadius: BorderRadius.circular(10), // Rounded corners
+                          borderRadius: BorderRadius.circular(10),
                         ),
                       ),
                       child: const Text(
@@ -185,7 +180,6 @@ class RecipePage extends StatelessWidget {
   }
 }
 
-// Custom Widget to clean up the code
 class IngredientChip extends StatelessWidget {
   final String label;
   const IngredientChip({super.key, required this.label});
